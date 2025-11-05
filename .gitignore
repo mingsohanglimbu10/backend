@@ -1,0 +1,47 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.log
+
+# Node / JS
+node_modules/
+yarn.lock
+package-lock.json
+pnpm-lock.yaml
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Build outputs
+build/
+dist/
+.out/
+.next/
+.temp/
+.tmp/
+coverage/
+
+# Environment / secrets
+.env
+.env.*
+*.local
+
+# IDEs
+.vscode/
+.idea/
+
+# Cursor/Extensions (avoid extremely long paths on Windows)
+.cursor/
+
+# Misc
+*.tgz
+*.zip
+*.tar
